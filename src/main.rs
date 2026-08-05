@@ -23,4 +23,4 @@ fn main() {
 }
 
 
-//test
+// cargo run --bin main
