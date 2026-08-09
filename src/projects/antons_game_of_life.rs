@@ -22,6 +22,7 @@ pub fn game_of_life() {
     (11, 7), (15, 7),
     (12, 8), (13, 8),
     ];
+    //seed for glider gun
 
     for (x, y) in seed {
         grid.cells.insert((x, y), true);
