@@ -75,6 +75,7 @@ pub fn game_of_life() {
                 }
             }
             println!();
+            //creates newline to evict both print! outside of the buffer.
         }
         thread::sleep(Duration::from_millis(300));
     }

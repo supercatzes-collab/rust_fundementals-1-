@@ -7,7 +7,7 @@ pub fn play_1() {
     match input {
         1 => pattern(),
         2 => factorial(),
-        //3 => koop(),
+        3 => something(),
         _ => println!("Other"),
     }
 }
@@ -48,8 +48,10 @@ fn factorial() {
     println!("sum {}", sum);
 }
 
-//fn koop() {
-//    let x = 0;
-//    let y = 0;
-//   
-//}   
+fn something() {
+    let test: u32 = generic_int("insert int: ");
+    let output: u32 = test + 5;
+    println!("{} + {} = {}", test, 5, output);
+}
+
+
