@@ -21,3 +21,6 @@ pub use random_shits::*;
 
 pub mod antons_game_of_life;
 pub use antons_game_of_life::*;
+
+pub mod logic_parser;
+pub use logic_parser::*;

@@ -53,5 +53,3 @@ fn something() {
     let output: u32 = test + 5;
     println!("{} + {} = {}", test, 5, output);
 }
-
-
