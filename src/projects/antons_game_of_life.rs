@@ -45,8 +45,8 @@ pub fn game_of_life() {
         let mut tally: HashMap<(i32, i32), i32> = HashMap::new();
         for (x, y) in grid.cells.keys() {
             for (dx, dy) in &offset {
-                let x = x + dx;
-                let y = y + dy;
+                let nx = x + dx;
+                let ny = y + dy;
                 *tally.entry((x, y)).or_insert(0) += 1;
                 //Checks if tuple exists in tally, if not create it then add 1
                 //If exists but has no value, insert default 0 then add 1
