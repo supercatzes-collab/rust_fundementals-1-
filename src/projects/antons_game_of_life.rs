@@ -47,7 +47,7 @@ pub fn game_of_life() {
             for (dx, dy) in &offset {
                 let nx = x + dx;
                 let ny = y + dy;
-                *tally.entry((x, y)).or_insert(0) += 1;
+                *tally.entry((nx, ny)).or_insert(0) += 1;
                 //Checks if tuple exists in tally, if not create it then add 1
                 //If exists but has no value, insert default 0 then add 1
             }
